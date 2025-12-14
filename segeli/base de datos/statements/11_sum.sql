@@ -1,0 +1,1 @@
+SELECT sum(edad) FROM segeli.usuarios  --suma los datos de una columna

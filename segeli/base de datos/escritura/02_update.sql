@@ -1,0 +1,1 @@
+UPDATE segeli.usuarios SET apellidos = 'hernandes' WHERE usuarios_id = 6

@@ -1,0 +1,117 @@
+:root{
+    --bg: #f7f7fb;
+    --card: #ffffff;
+    --primary: #2563eb;
+    --text: #111827;
+    --muted: #6b7280;
+    --danger: #dc2626;
+    --radius: #10px;
+    --gab: 12px;
+    --max-width: 420px;
+}
+
+*{box-sizing: border-box;}
+html,body{height: 100%;}
+body{
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "segoe UI", Roboto, "helvetica neue", Arial;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.container{
+    width: 100%;
+    max-width: var(--max-width);
+    background: var(--card);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: 0 8px 24px rgba(15,23,42,0.08);
+}
+
+.title{
+    margin: 0 0 14px 0;
+    font-size: 20px;
+    text-align: center;
+}
+
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: var(--gab);
+}
+
+label{
+    font-size: 15px;
+    color: var(--muted);    
+}
+
+input[type="number"],
+select{
+    font-size: 20px;
+    padding: 10px 15px;
+    border: 1px solid #e6e7eb;
+    border-radius: 20px;
+    outline: none;
+}
+
+input[type="number"]:focus,
+select:focus{
+    border-color:var(--primary);
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.06);
+}
+
+.button{
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 0;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#calcularBtn{
+    background: var(--primary);
+    color: white;
+    border-radius: 5px;
+}
+
+#calcularBtn:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#limpiarBtn{
+    background: white;
+    color: var(--primary);
+    border: 1px solid rgba(121, 118, 118, 0.527);
+    border-radius: 5px;
+}
+
+.resultado{
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    background: #6b7280;
+    color: white;
+    font-weight: bold;
+}
+
+.resultado.error{
+    background: #fff1f2;
+    color: var(--danger);
+    border: 1px solid rgba(220, 38, 38, 0.08);
+}
+
+@media (max-width:480px){
+    .container{padding: 16px;}
+    body{padding: 12px;}
+}
